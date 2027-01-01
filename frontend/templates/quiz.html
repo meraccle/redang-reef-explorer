@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reef Quiz | Redang Reef Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="navbar">
+      <div class="navbar__left">
+        <a class="brand" href="index.html">
+          <img class="brand__logo" src="../static/images/logo.svg" alt="">
+          <span class="brand__name">Redang Reef Explorer</span>
+        </a>
+        <nav class="nav">
+          <a class="nav__link" href="index.html">Home</a>
+          <a class="nav__link" href="species.html">Species Directory</a>
+          <a class="nav__link nav__link--active" href="quiz.html">Reef Quiz</a>
+        </nav>
+      </div>
+      <label class="search">
+        <img src="../static/images/icon-search.svg" alt="">
+        <input type="search" id="species-search" placeholder="Search marine species...">
+      </label>
+    </div>
+  </header>
+
+  <main class="quiz">
+    <div class="quiz__glow quiz__glow--teal" aria-hidden="true"></div>
+    <div class="quiz__glow quiz__glow--coral" aria-hidden="true"></div>
+    <div class="quiz__glow quiz__glow--sky" aria-hidden="true"></div>
+
+    <section class="quiz-intro">
+      <h1>Identification &amp; Conservation Quiz</h1>
+      <p>Test your marine biology recognition, spot cryptic coral dwellers, and master sustainable snorkeling protocols to earn your official 2025 Digital Reef Ranger Pass.</p>
+    </section>
+
+    <section class="quiz-arena" id="quiz-arena">
+      <div class="quiz-left">
+        <div class="quiz-photo glass-card">
+          <img id="quiz-img" src="" alt="Mystery specimen">
+          <div class="quiz-photo__shade" aria-hidden="true"></div>
+        </div>
+        <div class="quiz-hud glass-card">
+          <div class="quiz-hud__row">
+            <span class="quiz-hud__icon">
+              <svg width="17" height="17" viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.500" cy="8.500" r="7"/><path d="M11.500 5.500 9.800 9.800 5.500 11.500 7.200 7.200z"/></svg>
+            </span>
+            <div>
+              <p class="quiz-hud__label">WAYPOINT</p>
+              <p class="quiz-hud__q">Question <span id="q-num">1</span> <small>of <span id="q-total">10</span></small></p>
+            </div>
+          </div>
+          <div class="quiz-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="q-track"><div class="quiz-track__fill" id="q-fill"></div></div>
+        </div>
+      </div>
+
+      <div class="quiz-right">
+        <div class="quiz-prompt glass-card"><h2 id="q-prompt">Identify this iconic Redang specimen and select its primary ecological contribution in preserving coral biodiversity:</h2></div>
+        <div class="quiz-options" id="q-options" role="radiogroup" aria-labelledby="q-prompt"></div>
+        <div class="quiz-actions">
+          <button type="button" class="quiz-btn quiz-btn--skip" id="btn-skip">Skip</button>
+          <button type="button" class="quiz-btn quiz-btn--next" id="btn-next" disabled>
+            <span id="btn-next-label">Next</span>
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h10M8 3l4 4-4 4"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-result glass-card" id="quiz-result" hidden>
+      <p class="quiz-result__eyebrow">Quiz complete</p>
+      <h2 class="quiz-result__score"><span id="res-score">0</span><small> / <span id="res-total">10</span></small></h2>
+      <p class="quiz-result__msg" id="res-msg"></p>
+      <div class="quiz-actions quiz-actions--center">
+        <a class="quiz-btn quiz-btn--skip" href="species.html">Browse species</a>
+        <button type="button" class="quiz-btn quiz-btn--next" id="btn-restart">Try again</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <img class="footer__logo" src="../static/images/logo.svg" alt="">
+      <p>Redang Marine Park Sanctuary © 2026 Redang Reef Explorer.</p>
+    </div>
+  </footer>
+
+  <script src="../static/js/quiz.js"></script>
+  <script src="../static/js/main.js"></script>
+</body>
+</html>
