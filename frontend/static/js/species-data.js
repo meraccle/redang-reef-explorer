@@ -1,0 +1,36 @@
+window.SPECIES = {
+  "clownfish": {
+    name: "Ocellaris Clownfish", malay: "Ikan Badut",
+    family: "Pomacentridae", subfamily: "Amphiprioninae",
+    scientific: "Amphiprion ocellaris", authority: "(Cuvier, 1830)",
+    intro: 'Commonly known as the <strong>False Percula</strong> or <strong>Common Clownfish</strong>. Universally celebrated for its unbreakable symbiotic reliance on stinging sea anemones along tropical Indo-Pacific barrier reefs.',
+    depthBadge: "Depth: 0.5 - 5m (Shallow Flat)", location: "Pasir Panjang",
+    diet: "Omnivore", dietNote: "Plankton, benthic microalgae & host scraps",
+    lifespan: "6 - 12", lifespanUnit: "yrs", lifespanNote: "Up to 20 years within marine reserves",
+    size: "7.0 - 11.0", sizeUnit: "cm", sizeNote: "Females notably larger than male companions",
+    depth: "0.5 - 5.0", depthUnit: "m", depthNote: "Sunlit photic zone & shallow lagoons",
+    video: { title: "Watch Ocellaris in Motion", text: "High-definition footage of symbiotic nesting behavior at Teluk Kalong reef shelf." },
+    audio: "0:03",
+    conduct: [
+      { title: "Maintain 1.5m Minimum Buffer", text: "Hover horizontally and avoid blocking the water column above the anemone. Nesting parents become intensely stressed and will nip exposed fingers to ward off perceived giants." },
+      { title: "Never Poke or Touch Anemones", text: "Touching tentacles triggers defensive retraction, leaving resident clownfish instantly exposed without camouflage shelter to roving trevallies and wrasses." },
+      { title: "Wear Reef-Safe Mineral Sunscreen", text: "Oxybenzone and octinoxate disrupt the chemical mucus film of Amphiprion and bleach host anemones within 96 hours of repeated exposure in shallow tide pools." }
+    ]
+  },
+
+  "moray-eel":            { name: "Moray Eel", malay: "Belut Laut", family: "Muraenidae", subfamily: "", scientific: "Muraenidae spp.", authority: "", intro: "Secretive reef predator that rests in crevices by day and hunts fishes and crustaceans by night.", depthBadge: "Depth: 1 - 50m (Reef Crevices)", location: "Redang Island", diet: "Carnivore", dietNote: "Fishes, crabs & octopus", lifespan: "10 - 30", lifespanUnit: "yrs", lifespanNote: "Varies by species", size: "60 - 150", sizeUnit: "cm", sizeNote: "Varies widely by species", depth: "1 - 50", depthUnit: "m", depthNote: "Rocky crevices & coral heads" },
+  "titan-triggerfish":    { name: "Titan Triggerfish", malay: "Ikan Jebong", family: "Balistidae", subfamily: "", scientific: "Balistoides viridescens", authority: "", intro: "Large, territorial triggerfish that fiercely guards its nest, so give it plenty of space.", depthBadge: "Depth: 1 - 50m", location: "Redang Island", diet: "Omnivore", dietNote: "Crustaceans, urchins & coral", lifespan: "-", lifespanUnit: "", lifespanNote: "confirm", size: "up to 75", sizeUnit: "cm", sizeNote: "confirm", depth: "1 - 50", depthUnit: "m", depthNote: "Outer reef slopes" },
+  "barracuda":            { name: "Barracuda", malay: "Ikan Alu-alu", family: "Sphyraenidae", subfamily: "", scientific: "Sphyraena barracuda", authority: "", intro: "Sleek open-water ambush predator, often seen hovering motionless near the reef edge.", depthBadge: "Depth: 0 - 100m (Open Water)", location: "Redang Island", diet: "Carnivore", dietNote: "Fishes", lifespan: "-", lifespanUnit: "", lifespanNote: "confirm", size: "up to 200", sizeUnit: "cm", sizeNote: "confirm", depth: "0 - 100", depthUnit: "m", depthNote: "Open water & reef edges" },
+  "goatfish":             { name: "Goatfish", malay: "Ikan Biji Nangka Biasa", family: "Mullidae", subfamily: "", scientific: "Upeneus sulphureus", authority: "", intro: "Uses sensitive chin barbels to probe sandy bottoms for hidden prey.", depthBadge: "Depth: 1 - 50m (Sandy Bottoms)", location: "Redang Island", diet: "Carnivore", dietNote: "Small invertebrates in sand", lifespan: "-", lifespanUnit: "", lifespanNote: "confirm", size: "-", sizeUnit: "cm", sizeNote: "confirm", depth: "1 - 50", depthUnit: "m", depthNote: "Sandy reef flats" },
+  "blacktip-reef-shark":  { name: "Blacktip Reef Shark", malay: "Yu Sirip Hitam", family: "Carcharhinidae", subfamily: "", scientific: "Carcharhinus melanopterus", authority: "", intro: "A shy, fast reef shark recognisable by black fin tips, often seen in the shallows of Teluk Kalong.", depthBadge: "Depth: 0 - 75m (Reef Flats)", location: "Teluk Kalong", diet: "Carnivore", dietNote: "Small fishes & squid", lifespan: "-", lifespanUnit: "", lifespanNote: "confirm", size: "up to 160", sizeUnit: "cm", sizeNote: "confirm", depth: "0 - 75", depthUnit: "m", depthNote: "Shallow reef flats" },
+  "damselfish":           { name: "Damselfish", malay: "Ikan Gombing", family: "Pomacentridae", subfamily: "", scientific: "Pomacentridae spp.", authority: "", intro: "Small, feisty reef fish that farm and defend patches of algae.", depthBadge: "Depth: 1 - 15m", location: "Redang Island", diet: "Omnivore", dietNote: "Algae & zooplankton", lifespan: "-", lifespanUnit: "", lifespanNote: "confirm", size: "-", sizeUnit: "cm", sizeNote: "confirm", depth: "1 - 15", depthUnit: "m", depthNote: "Coral gardens" },
+  "butterflyfish":        { name: "Butterflyfish", malay: "Ikan Bagang", family: "Chaetodontidae", subfamily: "", scientific: "Chaetodontidae spp.", authority: "", intro: "Delicate, brightly patterned coral feeders that often swim in mated pairs.", depthBadge: "Depth: 1 - 20m", location: "Redang Island", diet: "Corallivore", dietNote: "Coral polyps & small invertebrates", lifespan: "-", lifespanUnit: "", lifespanNote: "confirm", size: "-", sizeUnit: "cm", sizeNote: "confirm", depth: "1 - 20", depthUnit: "m", depthNote: "Coral-rich reefs" },
+  "angelfish":            { name: "Angelfish", malay: "Ikan Layang-layang", family: "Pomacanthidae", subfamily: "", scientific: "Pomacanthidae spp.", authority: "", intro: "Elegant, vividly striped reef fish that graze on sponges and tunicates.", depthBadge: "Depth: 3 - 30m", location: "Redang Island", diet: "Omnivore", dietNote: "Sponges & tunicates", lifespan: "-", lifespanUnit: "", lifespanNote: "confirm", size: "-", sizeUnit: "cm", sizeNote: "confirm", depth: "3 - 30", depthUnit: "m", depthNote: "Reef slopes" },
+  "parrotfish":           { name: "Parrotfish", malay: "Ikan Bayan", family: "Scaridae", subfamily: "", scientific: "Scaridae spp.", authority: "", intro: "Scrapes algae from coral and produces much of the reef's white sand.", depthBadge: "Depth: 1 - 30m", location: "Redang Island", diet: "Herbivore", dietNote: "Algae scraped from rock & coral", lifespan: "-", lifespanUnit: "", lifespanNote: "confirm", size: "-", sizeUnit: "cm", sizeNote: "confirm", depth: "1 - 30", depthUnit: "m", depthNote: "Reef crest & flats" }
+};
+
+window.DEFAULT_CONDUCT = [
+  { title: "Maintain 1.5m Minimum Buffer", text: "Keep your distance and avoid chasing or cornering marine life. Stressed animals abandon feeding and nesting sites." },
+  { title: "Never Touch Corals or Wildlife", text: "Even light contact damages protective mucus layers and can spread disease across the reef." },
+  { title: "Wear Reef-Safe Mineral Sunscreen", text: "Chemical sunscreens such as oxybenzone harm corals. Choose mineral formulas or wear a rash guard." }
+];

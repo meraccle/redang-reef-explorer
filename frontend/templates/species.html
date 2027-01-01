@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Species Directory | Redang Reef Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="navbar">
+      <div class="navbar__left">
+        <a class="brand" href="index.html">
+          <img class="brand__logo" src="../static/images/logo.svg" alt="">
+          <span class="brand__name">Redang Reef Explorer</span>
+        </a>
+        <nav class="nav">
+          <a class="nav__link" href="index.html">Home</a>
+          <a class="nav__link nav__link--active" href="species.html">Species Directory</a>
+          <a class="nav__link" href="quiz.html">Reef Quiz</a>
+        </nav>
+      </div>
+      <label class="search">
+        <img src="../static/images/icon-search.svg" alt="">
+        <input type="search" id="species-search" placeholder="Search marine species...">
+      </label>
+    </div>
+  </header>
+
+  <main class="species-page">
+    <div class="species-page__top-fade" aria-hidden="true"></div>
+    <div class="species-page__glow species-page__glow--teal" aria-hidden="true"></div>
+    <div class="species-page__glow species-page__glow--coral" aria-hidden="true"></div>
+
+    <section class="species-head">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb__sep">/</span>
+        <span class="breadcrumb__current">Explore the Reef</span>
+      </div>
+      <h1 class="species-head__title">Species in Redang Island</h1>
+      <p class="species-head__subtitle">Explore species in Redang Island using our taxonomy discovery.</p>
+    </section>
+
+    <section class="toolbar">
+      <div class="toolbar__row">
+        <label class="toolbar__search">
+          <img src="../static/images/icon-search-lg.svg" alt="">
+          <input type="search" id="catalog-search" placeholder="Search by binomial name, local family, color pattern, or reef zone...">
+        </label>
+        <div class="toolbar__sort">
+          <span class="toolbar__sort-label">
+            <img src="../static/images/icon-sort.svg" alt="">
+            Sort:
+          </span>
+          <select class="toolbar__select" id="sort-select" aria-label="Sort species">
+            <option value="depth-asc">Depth: Crest to Abyss (0m → 35m)</option>
+            <option value="depth-desc">Depth: Abyss to Crest (35m → 0m)</option>
+            <option value="name">Name: A → Z (English)</option>
+            <option value="malay">Nama: A → Z (Bahasa Melayu)</option>
+            <option value="latin">Scientific name: A → Z</option>
+            <option value="family">Family: A → Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="chips" id="zone-chips">
+        <button class="chip chip--active" type="button">All Species (10 Featured)</button>
+        <button class="chip" type="button">Shallow Anemone Crest (0–5m)</button>
+        <button class="chip" type="button">Coral Gardens (5–15m)</button>
+        <button class="chip" type="button">Drop-offs &amp; Pinnacles (15–35m)</button>
+        <button class="chip" type="button">Pelagic &amp; Apex Predators</button>
+      </div>
+    </section>
+
+    <section class="catalog">
+      <div class="catalog__head">
+        <span class="catalog__dot"></span>
+        <h2 class="catalog__title">Sanctuary Catalog</h2>
+        <span class="catalog__count" id="catalog-count">10 cataloged</span>
+      </div>
+
+      <div class="catalog__grid" id="species-grid">
+
+        <a class="species-card" href="species-detail.html?name=moray-eel" data-malay="Belut Laut" data-aliases="Belut Moray, Malung" data-sci-sort="Muraenidae" data-depth-min="1" data-depth-max="50">
+          <div class="species-card__image"><img src="../static/images/species-moray-eel.png" alt="Moray Eel"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Muraenidae</p>
+            <h3 class="species-card__name">Moray Eel</h3>
+            <p class="species-card__malay">Belut Laut</p>
+            <p class="species-card__latin">Multiple species</p>
+            <div class="species-card__tags"><span>Reef Crevices</span><span>Ambush Hunter</span></div>
+          </div>
+        </a>
+
+        <a class="species-card" href="species-detail.html?name=titan-triggerfish" data-malay="Ikan Jebong" data-sci-sort="Balistoides viridescens" data-depth-min="1" data-depth-max="50">
+          <div class="species-card__image"><img src="../static/images/species-titan-triggerfish.png" alt="Titan Triggerfish"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Balistidae</p>
+            <h3 class="species-card__name">Titan Triggerfish</h3>
+            <p class="species-card__malay">Ikan Jebong</p>
+            <p class="species-card__latin">Balistoides viridescens</p>
+            <div class="species-card__tags"><span>Territorial</span><span>Nest Guarding</span></div>
+          </div>
+        </a>
+
+        <a class="species-card" href="species-detail.html?name=barracuda" data-malay="Ikan Alu-alu" data-sci-sort="Sphyraena barracuda" data-depth-min="0" data-depth-max="100">
+          <div class="species-card__image"><img src="../static/images/species-barracuda.png" alt="Barracuda"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Sphyraenidae</p>
+            <h3 class="species-card__name">Barracuda</h3>
+            <p class="species-card__malay">Ikan Alu-alu</p>
+            <p class="species-card__latin">Sphyraena barracuda</p>
+            <div class="species-card__tags"><span>Ambush Predator</span><span>Open Water</span></div>
+          </div>
+        </a>
+
+        <a class="species-card" href="species-detail.html?name=goatfish" data-malay="Ikan Biji Nangka Biasa" data-sci-sort="Upeneus sulphureus" data-depth-min="1" data-depth-max="50">
+          <div class="species-card__image"><img src="../static/images/species-goatfish.png" alt="Goatfish"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Mullidae</p>
+            <h3 class="species-card__name">Goatfish</h3>
+            <p class="species-card__malay">Ikan Biji Nangka Biasa</p>
+            <p class="species-card__latin">Upeneus sulphureus</p>
+            <div class="species-card__tags"><span>Barbel Feeder</span><span>Sandy Bottoms</span></div>
+          </div>
+        </a>
+
+        <a class="species-card" href="species-detail.html?name=blacktip-reef-shark" data-malay="Yu Sirip Hitam" data-sci-sort="Carcharhinus melanopterus" data-depth-min="0" data-depth-max="75">
+          <div class="species-card__image"><img src="../static/images/species-blacktip-reef-shark.png" alt="Blacktip Reef Shark"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Carcharhinidae</p>
+            <h3 class="species-card__name">Blacktip Reef Shark</h3>
+            <p class="species-card__malay">Yu Sirip Hitam</p>
+            <p class="species-card__latin">Carcharhinus melanopterus</p>
+            <div class="species-card__tags"><span>Teluk Kalong Nursery</span><span>Shy Piscivore</span></div>
+          </div>
+        </a>
+
+        <a class="species-card" href="species-detail.html?name=clownfish" data-malay="Ikan Badut" data-sci-sort="Pomacentridae Amphiprion" data-depth-min="1" data-depth-max="15">
+          <div class="species-card__image"><img src="../static/images/species-clownfish.png" alt="Clownfish"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Pomacentridae</p>
+            <h3 class="species-card__name">Clownfish</h3>
+            <p class="species-card__malay">Ikan Badut</p>
+            <p class="species-card__latin">Multiple species</p>
+            <div class="species-card__tags"><span>Host: Heteractis</span><span>Pasir Panjang</span></div>
+          </div>
+        </a>
+
+        <a class="species-card" href="species-detail.html?name=damselfish" data-malay="Ikan Gombing" data-sci-sort="Pomacentridae" data-depth-min="1" data-depth-max="15">
+          <div class="species-card__image"><img src="../static/images/species-damselfish.png" alt="Damselfish"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Pomacentridae</p>
+            <h3 class="species-card__name">Damselfish</h3>
+            <p class="species-card__malay">Ikan Gombing</p>
+            <p class="species-card__latin">Multiple species</p>
+            <div class="species-card__tags"><span>Algae Gardener</span><span>Territorial</span></div>
+          </div>
+        </a>
+
+        <a class="species-card" href="species-detail.html?name=butterflyfish" data-malay="Ikan Bagang" data-sci-sort="Chaetodontidae" data-depth-min="1" data-depth-max="20">
+          <div class="species-card__image"><img src="../static/images/species-butterflyfish.png" alt="Butterflyfish"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Chaetodontidae</p>
+            <h3 class="species-card__name">Butterflyfish</h3>
+            <p class="species-card__malay">Ikan Bagang</p>
+            <p class="species-card__latin">Multiple species</p>
+            <div class="species-card__tags"><span>Coral Feeder</span><span>Mated Pairs</span></div>
+          </div>
+        </a>
+
+        <a class="species-card" href="species-detail.html?name=angelfish" data-malay="Ikan Layang-layang" data-sci-sort="Pomacanthidae" data-depth-min="3" data-depth-max="30">
+          <div class="species-card__image"><img src="../static/images/species-angelfish.png" alt="Angelfish"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Pomacanthidae</p>
+            <h3 class="species-card__name">Angelfish</h3>
+            <p class="species-card__malay">Ikan Layang-layang</p>
+            <p class="species-card__latin">Multiple species</p>
+            <div class="species-card__tags"><span>Bioluminescent Striping</span><span>Tunicates/Sponges</span></div>
+          </div>
+        </a>
+
+        <a class="species-card" href="species-detail.html?name=parrotfish" data-malay="Ikan Bayan" data-sci-sort="Scaridae" data-depth-min="1" data-depth-max="30">
+          <div class="species-card__image"><img src="../static/images/species-parrotfish.png" alt="Parrotfish"></div>
+          <div class="species-card__body">
+            <p class="species-card__family">Scaridae</p>
+            <h3 class="species-card__name">Parrotfish</h3>
+            <p class="species-card__malay">Ikan Bayan</p>
+            <p class="species-card__latin">Multiple species</p>
+            <div class="species-card__tags"><span>Sand Producer</span><span>Massive Shoals</span></div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <img class="footer__logo" src="../static/images/logo.svg" alt="">
+      <p>Redang Marine Park Sanctuary © 2026 Redang Reef Explorer.</p>
+    </div>
+  </footer>
+
+  <script src="../static/js/main.js"></script>
+</body>
+</html>
