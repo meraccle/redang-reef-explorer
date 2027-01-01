@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redang Reef Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="header">
+    <div class="navbar">
+      <div class="navbar__left">
+        <a class="brand" href="index.html">
+          <img class="brand__logo" src="../static/images/logo.svg" alt="">
+          <span class="brand__name">Redang Reef Explorer</span>
+        </a>
+        <nav class="nav">
+          <a class="nav__link nav__link--active" href="index.html">Home</a>
+          <a class="nav__link" href="species.html">Species Directory</a>
+          <a class="nav__link" href="quiz.html">Reef Quiz</a>
+        </nav>
+      </div>
+      <label class="search">
+        <img src="../static/images/icon-search.svg" alt="">
+        <input type="search" id="species-search" placeholder="Search marine species...">
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg"></div>
+      <div class="hero__content">
+        <div class="pill">
+          <span class="pill__dot"></span>
+          <span>Pulau Redang, Terengganu, Malaysia</span>
+        </div>
+        <h1 class="hero__title">
+          <span>Discover Redang’s</span> <span class="hero__title-accent">Coral Reef Life</span>
+        </h1>
+        <p class="hero__subtitle">
+          An interactive marine encyclopedia and digital field guide to explore native
+          tropical species, bioluminescent coral shelves, and sanctuary zones before
+          diving into South China Sea waters.
+        </p>
+        <a class="hero__cta" href="#reef">
+          <span>Explore the Reef</span>
+          <img src="../static/images/icon-arrow-down.svg" alt="">
+        </a>
+      </div>
+    </section>
+
+    <!-- REEF (floating species) -->
+    <section class="reef" id="reef">
+      <img class="reef__wave" src="../static/images/wave-top.svg" alt="">
+      <div class="reef__water">
+        <!-- Each fish is placed with percentages so the scene scales with the page.
+             Add data-species="..." and a link later to open the species page. -->
+        <img class="fish fish--hover" style="left:9.8%;top:9.1%;width:15.6%"  src="../static/images/fish-1.png" alt="Butterflyfish" data-species="butterflyfish">
+        <img class="fish" style="left:75.9%;top:18.8%;width:15.6%" src="../static/images/fish-2.png" alt="Fish">
+        <img class="fish" style="left:15.5%;top:32.4%;width:15.6%" src="../static/images/fish-3.png" alt="Fish">
+        <img class="fish" style="left:44.9%;top:28.6%;width:17.2%" src="../static/images/fish-4.png" alt="Fish">
+        <img class="fish" style="left:48.1%;top:4.4%;width:15.6%"  src="../static/images/fish-5.png" alt="Fish">
+        <img class="fish" style="left:42.2%;top:54.2%;width:15.6%" src="../static/images/fish-6.png" alt="Fish">
+        <img class="fish fish--flip" style="left:10.4%;top:55%;width:15.6%"  src="../static/images/fish-7.png" alt="Fish">
+        <img class="fish fish--flip" style="left:74%;top:47.8%;width:15.6%"  src="../static/images/fish-8.png" alt="Fish">
+        <img class="fish" style="left:70.5%;top:75.4%;width:17.2%" src="../static/images/fish-9.png" alt="Fish">
+        <img class="fish" style="left:16%;top:67%;width:43%"       src="../static/images/fish-10.png" alt="Shark">
+      </div>
+    </section>
+
+    <!-- SAFETY GUIDE + QUIZ CTA -->
+    <section class="guide">
+      <div class="guide__head">
+        <h2 class="guide__title">Snorkeler’s Reef Safety &amp; Etiquette Guide</h2>
+        <p class="guide__intro">
+          Preserve Pulau Redang's fragile coral ecosystems and marine habitats with these
+          vital guidelines before entering the water.
+        </p>
+      </div>
+
+      <div class="guide__grid">
+        <article class="card card--illustration">
+          <div class="card__image">
+            <img src="../static/images/snorkeler.png" alt="Snorkeler swimming above a coral reef">
+          </div>
+          <p class="card__caption">
+            Redang's reefs house over 500 coral species and thousands of fish
+            varieties. Mindful presence ensures these thriving coral nurseries
+            endure for generations.
+          </p>
+        </article>
+
+        <div class="guide__right">
+          <div class="rules">
+            <article class="rule rule--coral">
+              <span class="rule__icon rule__icon--coral"><img src="../static/images/icon-touch.svg" alt=""></span>
+              <div>
+                <h3>1. Look, Don't Touch</h3>
+                <p>Living corals are fragile polyps built over centuries. Physical contact or fin kicks destroy decades of growth and can cause painful coral cuts or stings.</p>
+              </div>
+            </article>
+            <article class="rule rule--teal">
+              <span class="rule__icon rule__icon--teal"><img src="../static/images/icon-fish.svg" alt=""></span>
+              <div>
+                <h3>2. Never Feed the Fish</h3>
+                <p>Feeding disrupts natural grazing behaviors, promotes aggressive fish swarming, and upsets the algae balance essential to coral health.</p>
+              </div>
+            </article>
+            <article class="rule rule--blue">
+              <span class="rule__icon rule__icon--blue"><img src="../static/images/icon-sunscreen.svg" alt=""></span>
+              <div>
+                <h3>3. Use Reef-Safe Sunscreen</h3>
+                <p>Conventional sunscreens contain oxybenzone and octinoxate that cause coral bleaching. Use mineral-based (non-nano zinc oxide) formulations.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="quiz-cta">
+            <div class="quiz-cta__text">
+              <span class="quiz-cta__icon"><img src="../static/images/icon-quiz.svg" alt=""></span>
+              <p>Ready to test your eco-diving ethics and specimen spotting skills?</p>
+            </div>
+            <a class="btn btn--coral" href="quiz.html">
+              <span>Start Reef Safety &amp; Species Quiz</span>
+              <img src="../static/images/icon-arrow-right.svg" alt="">
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <img class="footer__logo" src="../static/images/logo.svg" alt="">
+      <p>Redang Marine Park Sanctuary © 2026 Redang Reef Explorer.</p>
+    </div>
+  </footer>
+
+  <script src="../static/js/main.js"></script>
+</body>
+</html>
